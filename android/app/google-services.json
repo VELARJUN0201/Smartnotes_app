@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "330294853274",
+    "project_id": "smart-notes-695eb",
+    "storage_bucket": "smart-notes-695eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:330294853274:android:eea70135c9563fd2782923",
+        "android_client_info": {
+          "package_name": "com.example.p1_smartnotes_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJUo5nnQdk54SCsIVgznPR-yV2WgVdVaU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
